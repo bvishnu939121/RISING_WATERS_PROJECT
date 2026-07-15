@@ -163,13 +163,6 @@ The application predicts:
 
 ---
 
-## Contributors
-
-- @Vishnu-5346
-- @tulasiraman9787
-- @vadditejasree
-- @Purandareswar
-
 B.Tech – Artificial Intelligence & Machine Learning
 
 SmartBridge Internship Project
